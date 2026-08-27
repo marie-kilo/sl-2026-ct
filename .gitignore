@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+env/
+.venv/
+.ruff_cache/
+
+data/*.csv
+data/*.parquet
